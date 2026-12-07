@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sermon Prep feed — Second + Third Sundays in Advent, Series B (Dec 6 + Dec 13, 2026). 19 episodes included (11 Advent 2 + 8 Advent 3). Two Advent 3 episodes pending: 1517 Preaching the Text (mp3 URL not yet retrieved) and Issues Etc Bender (not posted as of Dec 7). Channel link is the GitHub Pages feed URL. Enclosure lengths from page-stated MB are converted from rounded MB and are approximate; the Concordia Advent 3 length is estimated from its Advent 2 sibling. -->
+<!-- Sermon Prep feed — Second + Third Sundays in Advent, Series B (Dec 6 + Dec 13, 2026). 20 episodes included (11 Advent 2 + 9 Advent 3). One Advent 3 episode pending: Issues Etc Bender (not posted as of Dec 7). Channel link is the GitHub Pages feed URL. Enclosure lengths from page-stated MB are converted from rounded MB and are approximate; the Concordia Advent 3 length is estimated from its Advent 2 sibling. -->
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Sermon Prep</title>
@@ -129,6 +129,16 @@
       <description>Concordia Seminary's Lectionary Kick-start on the Third Sunday in Advent, Series B. Preaching help for the Third Sunday in Advent, Series B. Enclosure length is estimated from the Advent 2 episode at the same bitrate; the true RSS enclosure length was not retrievable.</description>
       <enclosure url="https://traffic.libsyn.com/secure/80ff42ff-94c1-4db6-af31-20600c97f0eb/Advent_3_FINAL_mixdown.mp3?dest-id=4016817" length="35417000" type="audio/mpeg" />
       <itunes:duration>24:24</itunes:duration>
+    </item>
+
+    <item>
+      <title>John 1:6-8, 19-28 – Advent 3 (B) — Preaching the Text (1517)</title>
+      <link>https://www.1517.org/podcast-overview/john-16-8-19-28-advent-3-b</link>
+      <guid isPermaLink="true">https://www.1517.org/podcast-overview/john-16-8-19-28-advent-3-b</guid>
+      <pubDate>Tue, 12 Dec 2023 19:00:00 GMT</pubDate>
+      <description>Stephen Paulson on John 1:6-8, 19-28: the witness of John the Baptist. Preaching help for the Third Sunday in Advent, Series B.</description>
+      <enclosure url="https://traffic.libsyn.com/secure/1a402272-440f-4780-bcf2-a22817006ef4/Preaching_the_Text__Advent_3_B_-_121223_1.10_PM.mp3?dest-id=3768702" length="47908931" type="audio/mpeg" />
+      <itunes:duration>43:05</itunes:duration>
     </item>
 
     <item>

@@ -11,6 +11,12 @@
       <itunes:category text="Christianity" />
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://lawman1980.github.io/lectionary_study/cover.jpg" />
+    <image>
+      <url>https://lawman1980.github.io/lectionary_study/cover.jpg</url>
+      <title>Sermon Prep</title>
+      <link>https://lawman1980.github.io/lectionary_study/feed.xml</link>
+    </image>
 
     <item>
       <title>The Second Sunday in Advent — Lectionary Kick-start (Concordia Seminary)</title>

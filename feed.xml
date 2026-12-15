@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sermon Prep feed — Second + Third Sundays in Advent, Series B (Dec 6 + Dec 13, 2026). 21 episodes included (11 Advent 2 + 10 Advent 3). Channel link is the GitHub Pages feed URL. Enclosure lengths from page-stated MB are converted from rounded MB and are approximate; the Concordia Advent 3 length is estimated from its Advent 2 sibling. -->
+<!-- Sermon Prep feed — Second, Third + Fourth Sundays in Advent, Series B (Dec 6, Dec 13 + Dec 20, 2026). 31 episodes included (11 Advent 2 + 10 Advent 3 + 10 Advent 4). Channel link is the GitHub Pages feed URL. Enclosure lengths from page-stated MB are converted from rounded MB and are approximate; the Concordia Advent 3 and Advent 4 lengths and the 1517 Advent 4 length are estimated from sibling episodes. -->
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Sermon Prep</title>
@@ -225,6 +225,103 @@
       <description>The Word of the Lord Endures Forever: the Book of Psalms, part 265 (Psalms 126:1-6). Preaching help for the Third Sunday in Advent, Series B.</description>
       <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/070926.mp3" length="14200000" type="audio/mpeg" />
       <itunes:duration>15:32</itunes:duration>
+    </item>
+
+    <item>
+      <title>The Fourth Sunday in Advent — Lectionary Kick-start (Concordia Seminary)</title>
+      <link>https://concordiatheology.org/2026/12/the-fourth-sunday-in-advent/</link>
+      <guid isPermaLink="true">https://concordiatheology.org/2026/12/the-fourth-sunday-in-advent/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:06:00 GMT</pubDate>
+      <description>Concordia Seminary's Lectionary Kick-start on the Fourth Sunday in Advent, Series B. Preaching help for the Fourth Sunday in Advent, Series B. Enclosure length is estimated from the Advent 2 episode at the same bitrate; the true RSS enclosure length was not retrievable.</description>
+      <enclosure url="https://traffic.libsyn.com/secure/80ff42ff-94c1-4db6-af31-20600c97f0eb/Advent_4_FINAL_mixdown.mp3?dest-id=4016817" length="37159000" type="audio/mpeg" />
+      <itunes:duration>25:36</itunes:duration>
+    </item>
+
+    <item>
+      <title>Luke 1:26-38 – Advent 4 (B) — Preaching the Text (1517)</title>
+      <link>https://www.1517.org/podcast-overview/luke-126-38-advent-4-b</link>
+      <guid isPermaLink="true">https://www.1517.org/podcast-overview/luke-126-38-advent-4-b</guid>
+      <pubDate>Tue, 19 Dec 2023 20:40:00 GMT</pubDate>
+      <description>John Hoyum and Steve Paulson on Luke's account of the annunciation: Gabriel, Mary, and the child conceived by the Holy Spirit. Preaching help for the Fourth Sunday in Advent, Series B. Enclosure length is estimated from the Advent 3 episode at the same bitrate; the true RSS enclosure length was not retrievable.</description>
+      <enclosure url="https://traffic.libsyn.com/secure/1a402272-440f-4780-bcf2-a22817006ef4/Preaching_the_Text__Advent_4_B_-_121923_12.38_PM.mp3?dest-id=3768702" length="51819000" type="audio/mpeg" />
+      <itunes:duration>46:36</itunes:duration>
+    </item>
+
+    <item>
+      <title>Looking Forward to Sunday Morning: Fourth Sunday in Advent &amp; Christmas Eve — Dr. Carl Fickenscher (Issues Etc)</title>
+      <link>https://issuesetc.org/2020/12/17/looking-forward-to-sunday-morning-3-year-lectionary-the-fourth-sunday-in-advent-christmas-eve-dr-carl-fickenscher-12-17-20/</link>
+      <guid isPermaLink="true">https://issuesetc.org/2020/12/17/looking-forward-to-sunday-morning-3-year-lectionary-the-fourth-sunday-in-advent-christmas-eve-dr-carl-fickenscher-12-17-20/</guid>
+      <pubDate>Thu, 17 Dec 2020 12:00:00 GMT</pubDate>
+      <description>Dr. Carl Fickenscher on the Fourth Sunday in Advent and Christmas Eve, three-year lectionary. Preaching help for the Fourth Sunday in Advent, Series B.</description>
+      <enclosure url="http://www.podtrac.com/pts/redirect.mp3/podcast.issuesetc.org/3249121720encore2.mp3" length="39100000" type="audio/mpeg" />
+      <itunes:duration>42:44</itunes:duration>
+    </item>
+
+    <item>
+      <title>Looking Forward to Sunday Morning: Fourth Sunday in Advent — Pr. Sean Daenzer (Issues Etc)</title>
+      <link>https://issuesetc.org/2023/12/19/3533-looking-forward-to-sunday-morning-3-year-lectionary-fourth-sunday-in-advent-pr-sean-daenzer-12-19-23/</link>
+      <guid isPermaLink="true">https://issuesetc.org/2023/12/19/3533-looking-forward-to-sunday-morning-3-year-lectionary-fourth-sunday-in-advent-pr-sean-daenzer-12-19-23/</guid>
+      <pubDate>Tue, 19 Dec 2023 12:00:00 GMT</pubDate>
+      <description>Pr. Sean Daenzer on the Fourth Sunday in Advent, three-year lectionary. Preaching help for the Fourth Sunday in Advent, Series B.</description>
+      <enclosure url="http://www.podtrac.com/pts/redirect.mp3/podcast.issuesetc.org/40371219233.mp3" length="52500000" type="audio/mpeg" />
+      <itunes:duration>57:22</itunes:duration>
+    </item>
+
+    <item>
+      <title>Looking Forward to Sunday Morning: Fourth Sunday in Advent — Pr. Peter Bender (Issues Etc)</title>
+      <link>https://issuesetc.org/2026/12/14/looking-forward-to-sunday-morning-three-year-lectionary-fourth-sunday-in-advent-pr-peter-bender-12-14-26-3481/</link>
+      <guid isPermaLink="true">https://issuesetc.org/2026/12/14/looking-forward-to-sunday-morning-three-year-lectionary-fourth-sunday-in-advent-pr-peter-bender-12-14-26-3481/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pr. Peter Bender of the Concordia Catechetical Academy on the Fourth Sunday in Advent, three-year lectionary. Preaching help for the Fourth Sunday in Advent, Series B.</description>
+      <enclosure url="http://www.podtrac.com/pts/redirect.mp3/podcast.issuesetc.org/48161214261.mp3" length="52900000" type="audio/mpeg" />
+      <itunes:duration>57:46</itunes:duration>
+    </item>
+
+    <item>
+      <title>304. The Gospel of Luke, Part 5 (Luke 1:26-38) — Pr. Will Weedon</title>
+      <link>https://thewordendures.org/2022/10/31/304-the-gospel-of-luke-part-5-luke-126-38-pr-will-weedon-10-31-22/</link>
+      <guid isPermaLink="true">https://thewordendures.org/2022/10/31/304-the-gospel-of-luke-part-5-luke-126-38-pr-will-weedon-10-31-22/</guid>
+      <pubDate>Mon, 31 Oct 2022 12:00:00 GMT</pubDate>
+      <description>The Word of the Lord Endures Forever: the Gospel of Luke, part 5 (Luke 1:26-38). Preaching help for the Fourth Sunday in Advent, Series B. Duration and exact file size were not published for this episode; the enclosure length is estimated from its sibling episodes.</description>
+      <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/103122.mp3" length="14800000" type="audio/mpeg" />
+    </item>
+
+    <item>
+      <title>203. The Book of Romans, Part 61 (Romans 16:21-27) — Pr. Will Weedon</title>
+      <link>https://thewordendures.org/2020/07/21/203-the-book-of-romans-part-61-romans-1621-27-pr-will-weedon-7-21-20/</link>
+      <guid isPermaLink="true">https://thewordendures.org/2020/07/21/203-the-book-of-romans-part-61-romans-1621-27-pr-will-weedon-7-21-20/</guid>
+      <pubDate>Tue, 21 Jul 2020 12:00:00 GMT</pubDate>
+      <description>The Word of the Lord Endures Forever: the Book of Romans, part 61 (Romans 16:21-27). Preaching help for the Fourth Sunday in Advent, Series B.</description>
+      <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/072120.mp3" length="13700000" type="audio/mpeg" />
+      <itunes:duration>14:58</itunes:duration>
+    </item>
+
+    <item>
+      <title>245. The Book of Psalms, Part 172 (Psalms 89:1-7) — Pr. Will Weedon</title>
+      <link>https://thewordendures.org/2025/09/02/245-the-book-of-psalms-part-172-psalms-891-7-pr-will-weedon-9-2-25/</link>
+      <guid isPermaLink="true">https://thewordendures.org/2025/09/02/245-the-book-of-psalms-part-172-psalms-891-7-pr-will-weedon-9-2-25/</guid>
+      <pubDate>Tue, 02 Sep 2025 12:00:00 GMT</pubDate>
+      <description>The Word of the Lord Endures Forever: the Book of Psalms, part 172 (Psalms 89:1-7). Preaching help for the Fourth Sunday in Advent, Series B. Duration and exact file size were not published for this episode; the enclosure length is estimated from its sibling episodes.</description>
+      <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/090225.mp3" length="14800000" type="audio/mpeg" />
+    </item>
+
+    <item>
+      <title>247. The Book of Psalms, Part 174 (Psalms 89:19-27) — Pr. Will Weedon</title>
+      <link>https://thewordendures.org/2025/09/04/247-the-book-of-psalms-part-174-psalms-8919-27-pr-will-weedon-9-4-25/</link>
+      <guid isPermaLink="true">https://thewordendures.org/2025/09/04/247-the-book-of-psalms-part-174-psalms-8919-27-pr-will-weedon-9-4-25/</guid>
+      <pubDate>Thu, 04 Sep 2025 12:00:00 GMT</pubDate>
+      <description>The Word of the Lord Endures Forever: the Book of Psalms, part 174 (Psalms 89:19-27). Preaching help for the Fourth Sunday in Advent, Series B.</description>
+      <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/090425.mp3" length="15400000" type="audio/mpeg" />
+      <itunes:duration>16:52</itunes:duration>
+    </item>
+
+    <item>
+      <title>248. The Book of Psalms, Part 175 (Psalms 89:28-37) — Pr. Will Weedon</title>
+      <link>https://thewordendures.org/2025/09/05/248-the-book-of-psalms-part-175-psalms-8928-37-pr-will-weedon-9-5-25/</link>
+      <guid isPermaLink="true">https://thewordendures.org/2025/09/05/248-the-book-of-psalms-part-175-psalms-8928-37-pr-will-weedon-9-5-25/</guid>
+      <pubDate>Fri, 05 Sep 2025 12:00:00 GMT</pubDate>
+      <description>The Word of the Lord Endures Forever: the Book of Psalms, part 175 (Psalms 89:28-37). Preaching help for the Fourth Sunday in Advent, Series B. Duration and exact file size were not published for this episode; the enclosure length is estimated from its sibling episodes.</description>
+      <enclosure url="http://dts.podtrac.com/redirect.mp3/vdma.issuesetc.org/090525.mp3" length="14800000" type="audio/mpeg" />
     </item>
 
   </channel>
